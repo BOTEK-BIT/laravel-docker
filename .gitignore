@@ -1,0 +1,16 @@
+# Laravel
+/vendor
+/node_modules
+.env
+.env.*
+/storage/*.key
+/storage/logs
+/storage/framework
+/bootstrap/cache
+
+# Docker
+/mysql_data
+
+# OS
+.DS_Store
+Thumbs.db
